@@ -1,0 +1,28 @@
+2025-09-25T23:46:54.483Z [INFO] API Request Received {"method":"GET","url":"/employees","ip":"::1","userAgent":"PostmanRuntime/7.47.1","body":{},"query":{},"params":{}}
+2025-09-25T23:46:54.486Z [INFO] Fetching all employees {"query":{},"ip":"::1"}
+2025-09-25T23:46:54.498Z [INFO] Successfully fetched all employees {"count":2,"ip":"::1"}
+2025-09-25T23:46:54.500Z [INFO] API Request Completed {"method":"GET","url":"/employees","statusCode":200,"duration":"17ms","ip":"::1","userAgent":"PostmanRuntime/7.47.1","responseSize":307,"userId":null}
+2025-09-25T23:47:38.810Z [INFO] API Request Received {"method":"GET","url":"/employees/1","ip":"::1","userAgent":"PostmanRuntime/7.47.1","body":{},"query":{},"params":{}}
+2025-09-25T23:47:38.827Z [INFO] Fetching employee by ID {"employeeId":1,"ip":"::1"}
+2025-09-25T23:47:38.831Z [WARN] Employee not found {"employeeId":1,"ip":"::1"}
+2025-09-25T23:47:38.832Z [INFO] API Request Completed {"method":"GET","url":"/employees/1","statusCode":404,"duration":"22ms","ip":"::1","userAgent":"PostmanRuntime/7.47.1","responseSize":30,"userId":null}
+2025-09-25T23:47:50.832Z [INFO] API Request Received {"method":"GET","url":"/employees/3","ip":"::1","userAgent":"PostmanRuntime/7.47.1","body":{},"query":{},"params":{}}
+2025-09-25T23:47:50.834Z [INFO] Fetching employee by ID {"employeeId":3,"ip":"::1"}
+2025-09-25T23:47:50.837Z [INFO] Successfully fetched employee {"employeeId":3,"ip":"::1"}
+2025-09-25T23:47:50.838Z [INFO] API Request Completed {"method":"GET","url":"/employees/3","statusCode":200,"duration":"6ms","ip":"::1","userAgent":"PostmanRuntime/7.47.1","responseSize":158,"userId":null}
+2025-09-25T23:50:15.399Z [INFO] API Request Received {"method":"POST","url":"/employees","ip":"::1","userAgent":"PostmanRuntime/7.47.1","body":{"name":"UserTest","email":"usertest@example.com","position":"Sr Java Application Developer","salary":180000},"query":{},"params":{}}
+2025-09-25T23:50:15.401Z [INFO] Creating new employee {"employeeData":{"name":"UserTest","email":"[HIDDEN]","position":"Sr Java Application Developer","salary":180000},"ip":"::1"}
+2025-09-25T23:50:15.411Z [INFO] Successfully created new employee {"employeeId":5,"email":"usertest@example.com","ip":"::1"}
+2025-09-25T23:50:15.412Z [INFO] API Request Completed {"method":"POST","url":"/employees","statusCode":201,"duration":"13ms","ip":"::1","userAgent":"PostmanRuntime/7.47.1","responseSize":116,"userId":null}
+2025-09-25T23:51:47.785Z [INFO] API Request Received {"method":"PUT","url":"/employees/3","ip":"::1","userAgent":"PostmanRuntime/7.47.1","body":{"name":"Sudibyo Harahap","email":"usertestupdate@example.com","position":"Sr Java Application Developer","salary":180000},"query":{},"params":{}}
+2025-09-25T23:51:47.787Z [INFO] Updating employee {"employeeId":3,"employeeData":{"name":"Sudibyo Harahap","email":"[HIDDEN]","position":"Sr Java Application Developer","salary":180000},"ip":"::1"}
+2025-09-25T23:51:47.810Z [INFO] Successfully updated employee {"employeeId":3,"email":"usertestupdate@example.com","ip":"::1"}
+2025-09-25T23:51:47.811Z [INFO] API Request Completed {"method":"PUT","url":"/employees/3","statusCode":200,"duration":"26ms","ip":"::1","userAgent":"PostmanRuntime/7.47.1","responseSize":129,"userId":null}
+2025-09-25T23:51:56.323Z [INFO] API Request Received {"method":"GET","url":"/employees","ip":"::1","userAgent":"PostmanRuntime/7.47.1","body":{},"query":{},"params":{}}
+2025-09-25T23:51:56.324Z [INFO] Fetching all employees {"query":{},"ip":"::1"}
+2025-09-25T23:51:56.327Z [INFO] Successfully fetched all employees {"count":3,"ip":"::1"}
+2025-09-25T23:51:56.328Z [INFO] API Request Completed {"method":"GET","url":"/employees","statusCode":200,"duration":"4ms","ip":"::1","userAgent":"PostmanRuntime/7.47.1","responseSize":485,"userId":null}
+2025-09-25T23:52:11.672Z [INFO] API Request Received {"method":"DELETE","url":"/employees/4","ip":"::1","userAgent":"PostmanRuntime/7.47.1","body":{},"query":{},"params":{}}
+2025-09-25T23:52:11.673Z [INFO] Deleting employee {"employeeId":4,"ip":"::1"}
+2025-09-25T23:52:11.699Z [INFO] Successfully deleted employee {"employeeId":4,"ip":"::1"}
+2025-09-25T23:52:11.701Z [INFO] API Request Completed {"method":"DELETE","url":"/employees/4","statusCode":200,"duration":"29ms","ip":"::1","userAgent":"PostmanRuntime/7.47.1","responseSize":43,"userId":null}
